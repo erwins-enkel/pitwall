@@ -104,7 +104,7 @@ jobs:
           targets: ${{ matrix.target }}
       # Uploads to the existing DRAFT release via `gh release upload <tag>`, which
       # matches by tag_name and works even though the git tag ref does not exist yet.
-      - uses: taiki-e/upload-rust-binary-action@f0d45ae91ee7b8ee928de7a9d04d893a08bcbec6 # v1, 2026-07-05
+      - uses: taiki-e/upload-rust-binary-action@9c415d4c67bf4e6c1b9887d871740f1a1414200d # v1, 2026-07-05
         with:
           bin: pitwall
           target: ${{ matrix.target }}
